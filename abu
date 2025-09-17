@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz Aniversário 🎂</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 Feliz Aniversário, Amiga! 🎉</h1>
+    <p>Preparei algumas surpresas especiais para você 💖</p>
+
+    <div class="links">
+      <a href="cartas/carta1.html" class="btn">📜 Cartas</a>
+      <a href="musicas/index.html" class="btn">🎶 Músicas</a>
+      <a href="fotos/index.html" class="btn">📸 Fotos</a>
+    </div>
+  </div>
+</body>
+</html>
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(135deg, #ffb6c1, #ffd700);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #333;
+}
+
+.container {
+  text-align: center;
+  background: #fff8dc;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+  color: #ff1493;
+}
+
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 15px 25px;
+  font-size: 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: white;
+  background: #ff69b4;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff1493;
+}
+// Efeito de confete 🎉
+document.addEventListener("DOMContentLoaded", () => {
+  const confettiCount = 100;
+  for (let i = 0; i < confettiCount; i++) {
+    let confetti = document.createElement("div");
+    confetti.classList.add("confetti");
+    confetti.style.left = Math.random() * 100 + "vw";
+    confetti.style.animationDuration = (Math.random() * 3 + 2) + "s";
+    confetti.style.backgroundColor = ["#ff69b4", "#ff1493", "#ffd700", "#87cefa"][Math.floor(Math.random() * 4)];
+    document.body.appendChild(confetti);
+
+    setTimeout(() => confetti.remove(), 5000);
+  }
+});
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Carta 1</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💌 Uma cartinha pra você</h1>
+    <p>Amiga, você é uma pessoa incrível e merece tudo de bom nessa vida. Espero que seu dia seja cheio de alegria, risadas e muito amor! 💖</p>
+    <a href="../index.html" class="btn">Voltar</a>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Músicas</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎶 Playlist especial</h1>
+    <ul style="list-style: none; padding: 0;">
+      <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank">Música 1</a></li>
+      <li><a href="https://open.spotify.com/" target="_blank">Música 2</a></li>
+      <li><a href="https://www.youtube.com/" target="_blank">Música 3</a></li>
+    </ul>
+    <a href="../index.html" class="btn">Voltar</a>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Fotos</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📸 Galeria</h1>
+    <div class="gallery">
+      <img src="foto1.jpg" alt="Foto 1">
+      <img src="foto2.jpg" alt="Foto 2">
+      <img src="foto3.jpg" alt="Foto 3">
+    </div>
+    <a href="../index.html" class="btn">Voltar</a>
+  </div>
+</body>
+</html>
+# 🎂 Site de Aniversário 🎂
+
+Um site simples e fofo feito para uma amiga especial 💖  
+
+## Estrutura
+- `index.html` → Página inicial  
+- `cartas/` → Cartinhas personalizadas  
+- `musicas/` → Links para músicas favoritas  
+- `fotos/` → Galeria de fotos  
+- `style.css` → Estilo do site  
+- `script.js` → Efeitos (confete 🎉)
+
+## Como usar
+1. Crie um repositório no GitHub e envie os arquivos.  
+2. Vá em **Configurações > Pages** e ative o **GitHub Pages**.  
+3. O site ficará disponível em `https://seu-usuario.github.io/nome-do-repositorio`.  
+
+## Personalização
+- Edite os textos em `cartas/`.  
+- Troque os links em `musicas/index.html`.  
+- Coloque suas imagens em `fotos/` e edite o `index.html` dessa pasta.  
+
+🎁 Pronto! Sua amiga vai receber um presente digital único.
